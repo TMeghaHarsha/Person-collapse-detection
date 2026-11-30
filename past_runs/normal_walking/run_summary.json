@@ -1,0 +1,14 @@
+{
+  "source_id": "multiple_people",
+  "status": "completed",
+  "frames_read": 341,
+  "frames_processed": 341,
+  "frames_skipped": 0,
+  "runtime_seconds": 21.629,
+  "device": "cpu",
+  "errors": [],
+  "display": "disabled",
+  "fps": 25.0,
+  "window_size": 30,
+  "alarm_threshold": 0.55
+}

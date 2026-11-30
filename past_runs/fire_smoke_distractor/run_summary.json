@@ -1,0 +1,14 @@
+{
+  "source_id": "Fire_and_Smoke_Joined",
+  "status": "completed",
+  "frames_read": 3133,
+  "frames_processed": 3133,
+  "frames_skipped": 0,
+  "runtime_seconds": 221.285,
+  "device": "cpu",
+  "errors": [],
+  "display": "disabled",
+  "fps": 17.541829583523857,
+  "window_size": 30,
+  "alarm_threshold": 0.55
+}

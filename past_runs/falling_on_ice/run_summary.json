@@ -1,0 +1,14 @@
+{
+  "source_id": "Falling_on_ice",
+  "status": "completed",
+  "frames_read": 130,
+  "frames_processed": 130,
+  "frames_skipped": 0,
+  "runtime_seconds": 10.861,
+  "device": "cpu",
+  "errors": [],
+  "display": "disabled",
+  "fps": 30.0,
+  "window_size": 30,
+  "alarm_threshold": 0.55
+}

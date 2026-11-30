@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+# Keep video files out of the repository. Add them locally under input_videos/.
+input_videos/*
+!input_videos/.gitkeep
+
+# New run output is local; past_runs/ contains the small saved summaries.
+runs/*
+!runs/.gitkeep

@@ -1,0 +1,17 @@
+model:
+  pose_weights: models/yolo11n-pose.pt
+  classifier_checkpoint: models/gru_motion_best.pt
+
+pose:
+  confidence: 0.25
+  tracker: bytetrack.yaml
+
+inference:
+  window_size: 30
+  frame_stride: 1
+
+temporal:
+  probability_threshold: 0.55
+  consecutive_positive: 3
+  rearm_negative: 5
+  cooldown_frames: 30
